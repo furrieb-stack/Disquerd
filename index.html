@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  
+  <title>Disquerd — Modern Async Python Discord Bot Framework</title>
+  <meta name="description" content="Disquerd is a blazing fast, type-safe Python library for Discord bots. Async core, slash commands, UI components, cog system. Built with aiohttp and msgspec.">
+  <meta name="keywords" content="disquerd, discord bot, python discord library, async discord bot, slash commands, discord.py alternative, python bot framework">
+  <meta name="author" content="Disquerd">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta name="theme-color" content="#ff4757">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Disquerd — Modern Async Python Discord Bot Framework">
+  <meta property="og:description" content="Blazing fast, type-safe Python library for Discord bots. Built with aiohttp and msgspec. Open source.">
+  <meta property="og:image" content="banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Disquerd">
+  <meta property="og:url" content="https://disquerd.fun/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@disquerd">
+  <meta name="twitter:title" content="Disquerd — Modern Async Python Discord Bot Framework">
+  <meta name="twitter:description" content="Blazing fast, type-safe Python library for Discord bots.">
+  <meta name="twitter:image" content="./banner.png">
+  
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://disquerd.fun/">
+  <link rel="alternate" hreflang="en" href="https://disquerd.fun/">
+  <link rel="alternate" hreflang="ru" href="https://disquerd.fun/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://disquerd.fun/">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "Disquerd",
+    "description": "Modern async Python library for Discord bots",
+    "programmingLanguage": "Python",
+    "version": "0.5.0",
+    "url": "https://disquerd.fun/",
+    "codeRepository": "https://github.com/disquerd/disquerd",
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="grid-bg"></div>
+  <div class="cursor-glow"></div>
+  
+  <div class="gradient-orb orb-1"></div>
+  <div class="gradient-orb orb-2"></div>
+  <div class="gradient-orb orb-3"></div>
+  <div class="gradient-orb orb-4"></div>
+  
+  <div class="particles-container" id="particles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="logo" data-reveal>
+        <img src="favicon.svg" alt="Disquerd" class="logo-icon">
+        <span class="logo-text">Disquerd</span>
+      </a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#features" class="nav-item" data-hover="Features">Features</a>
+        <a href="docs/" class="nav-item" data-hover="Documentation">Documentation</a>
+        <a href="docs/#api-reference" class="nav-item" data-hover="API">API</a>
+        <a href="docs/#examples" class="nav-item" data-hover="Examples">Examples</a>
+        <div class="nav-mobile-actions">
+          <a href="https://github.com/disquerd/disquerd" class="btn-ghost mobile-only" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="docs/" class="btn-primary mobile-only" style="width:100%;justify-content:center;margin-top:0.5rem;">Get Started</a>
+        </div>
+      </div>
+      <div class="nav-actions desktop-only">
+        <a href="https://github.com/disquerd/disquerd" class="btn-ghost" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          <span class="gh-stars">2.4k</span>
+        </a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="docs/" class="btn-primary ripple">Get Started</a>
+      </div>
+    </div>
+    <div class="nav-progress"></div>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="badge floating" data-reveal>
+          <span class="badge-dot"></span>
+          <span class="badge-text">Open Source</span>
+          <span class="badge-arrow">→</span>
+        </div>
+        <h1 class="hero-title" data-reveal>
+          <span class="title-line">Build Discord bots</span>
+          <span class="title-line gradient-text">with elegance</span>
+        </h1>
+        <p class="hero-description" data-reveal>
+          A next-generation async Python library for Discord. 
+          <span class="text-highlight">Blazing fast</span>, type-safe, and beautifully designed.
+        </p>
+        <div class="hero-cta" data-reveal>
+          <a href="docs/" class="btn-primary btn-large ripple">
+            Quick Start
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://github.com/disquerd/disquerd" class="btn-glass btn-large" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            Star on GitHub
+          </a>
+          <button class="btn-glass btn-large copy-pip" data-copy="pip install disquerd">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span class="copy-text">pip install disquerd</span>
+            <span class="copy-feedback">Copied!</span>
+          </button>
+        </div>
+        <div class="hero-code" data-reveal data-reveal-delay="200">
+          <div class="code-window tilt-effect">
+            <div class="code-header">
+              <div class="code-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="code-filename">bot.py</span>
+              <span class="code-lang">Python</span>
+            </div>
+            <pre><code><span class="token keyword">from</span> disquerd <span class="token keyword">import</span> <span class="token class-name">Bot</span>
+
+<span class="token class-name">bot</span> = <span class="token class-name">Bot</span>(<span class="token string">"YOUR_TOKEN"</span>)
+
+<span class="token decorator">@bot.slash_command</span>(<span class="token string">"ping"</span>)
+<span class="token keyword">async def</span> <span class="token function">ping</span>(<span class="token parameter">ctx</span>):
+    <span class="token keyword">await</span> ctx.<span class="token function">respond</span>(<span class="token string">"⚡ Pong!"</span>)
+
+bot.<span class="token function">run</span>()</code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat counter" data-target="10" data-suffix="x" data-reveal>
+          <span class="stat-value">0x</span>
+          <span class="stat-label">Faster</span>
+        </div>
+        <div class="stat counter" data-target="100" data-suffix="%" data-reveal>
+          <span class="stat-value">0%</span>
+          <span class="stat-label">Typed</span>
+        </div>
+        <div class="stat counter" data-target="5" data-suffix="kb" data-reveal>
+          <span class="stat-value">0kb</span>
+          <span class="stat-label">Tiny core</span>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="stat-value gradient-text">∞</span>
+          <span class="stat-label">Possibilities</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-header" data-reveal>
+        <span class="section-tag">Why Disquerd</span>
+        <h2 class="section-title">Everything you need.<br><span class="gradient-text">Nothing you don't.</span></h2>
+        <p class="section-description">Designed from the ground up to be the most intuitive Discord bot framework.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">01</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>Lightning Fast</h3>
+              <p>Built on aiohttp with msgspec serialization. Zero-copy parsing, minimal overhead.</p>
+              <ul class="feature-tags"><li>async/await</li><li>msgspec</li><li>aiohttp</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">02</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>Slash Commands</h3>
+              <p>First-class slash commands, context menus, and modals with automatic syncing.</p>
+              <ul class="feature-tags"><li>Slash</li><li>Context</li><li>Modals</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">03</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>UI Components</h3>
+              <p>Buttons, selects, modals. Intuitive builder API for complex interactive flows.</p>
+              <ul class="feature-tags"><li>Buttons</li><li>Selects</li><li>Modals</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">04</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>Type Safe</h3>
+              <p>Strict mypy/pyright typing. Catch errors at dev time, not runtime.</p>
+              <ul class="feature-tags"><li>mypy</li><li>pyright</li><li>strict</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">05</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>Cog System</h3>
+              <p>Modular, reloadable cogs. Clean architecture that scales with your bot.</p>
+              <ul class="feature-tags"><li>Modular</li><li>Reloadable</li><li>Scalable</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+        <div class="feature-card magnetic" data-reveal>
+          <div class="feature-card-inner">
+            <div class="feature-number">06</div>
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
+              <div class="feature-icon-glow"></div>
+            </div>
+            <div class="feature-content">
+              <h3>Lightweight</h3>
+              <p>Minimal deps, fast startup. Nothing extra, everything essential.</p>
+              <ul class="feature-tags"><li>Tiny</li><li>Fast</li><li>Clean</li></ul>
+            </div>
+            <div class="feature-card-border"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-content" data-reveal>
+        <div class="cta-glow"></div>
+        <h2>Ready to build<br><span class="gradient-text typing" data-text="something amazing?"></span></h2>
+        <p>Join thousands of developers who chose Disquerd for their Discord bots.</p>
+        <div class="cta-actions">
+          <a href="docs/" class="btn-primary btn-large ripple">Read the Docs</a>
+          <a href="https://discord.gg/disquerd" class="btn-glass btn-large" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09c-.01-.02-.04-.03-.07-.03c-1.5.26-2.93.71-4.27 1.33c-.01 0-.02.01-.03.02c-2.72 4.07-3.47 8.03-3.1 11.95c0 .02.01.04.03.05c1.8 1.32 3.53 2.12 5.24 2.65c.03.01.06 0 .07-.02c.4-.55.76-1.13 1.07-1.74c.02-.04 0-.08-.04-.09c-.57-.22-1.11-.48-1.64-.78c-.04-.02-.04-.08-.01-.11c.11-.08.22-.17.33-.25c.02-.02.05-.02.07-.01c3.44 1.57 7.15 1.57 10.55 0c.02-.01.05-.01.07.01c.11.09.22.17.33.26c.04.03.04.09-.01.11c-.52.31-1.07.56-1.64.78c-.04.01-.05.06-.04.09c.32.61.68 1.19 1.07 1.74c.03.01.06.02.09.01c1.72-.53 3.45-1.33 5.25-2.65c.02-.01.03-.03.03-.05c.44-4.53-.73-8.46-3.1-11.95c-.01-.01-.02-.02-.04-.02zM8.52 14.93c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12c0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12c0 1.17-.83 2.12-1.89 2.12z"/></svg>
+            Discord Community
+          </a>
+        </div>
+        <div class="cta-code">
+          <code>pip install disquerd</code>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="favicon.svg" alt="Disquerd" class="logo-icon small spin-on-hover">
+        <span>Disquerd</span>
+      </div>
+      <div class="footer-links">
+        <a href="docs/" class="link-underline">Documentation</a>
+        <a href="https://github.com/disquerd/disquerd" class="link-underline" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://discord.gg/disquerd" class="link-underline" target="_blank" rel="noopener">Discord</a>
+        <a href="https://pypi.org/project/disquerd" class="link-underline" target="_blank" rel="noopener">PyPI</a>
+        <a href="#" class="link-underline">License</a>
+      </div>
+      <p class="footer-copy">© 2025 Disquerd. MIT License.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/index.js"></script>
+</body>
+</html>

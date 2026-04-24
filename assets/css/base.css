@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg: #ebebeb;
+  --bg-card: #fff;
+  --text: #2b2b2b;
+  --muted: #8a8a8a;
+  --faint: #c0c0c0;
+  --border: #ddd;
+  --bar-bg: #2b2b2b;
+  --red: #e53935;
+  --badge-border: rgba(229,57,53,.15);
+  --badge-bg: rgba(229,57,53,.03);
+  --badge-text: #aaa;
+  --tooltip-bg: #2b2b2b;
+  --tooltip-text: #eee;
+  --link: #e53935;
+}
+
+[data-theme="dark"] {
+  --bg: #1a1a1a;
+  --bg-card: #222;
+  --text: #e0e0e0;
+  --muted: #777;
+  --faint: #444;
+  --border: #333;
+  --bar-bg: #e0e0e0;
+  --red: #ef5350;
+  --badge-border: rgba(239,83,80,.2);
+  --badge-bg: rgba(239,83,80,.06);
+  --badge-text: #888;
+  --tooltip-bg: #333;
+  --tooltip-text: #ccc;
+  --link: #ef5350;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  transition: background .4s ease, color .4s ease;
+}
+
+.ctrl-btn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--faint);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  transition: all .25s ease;
+  position: relative;
+}
+
+.ctrl-btn:hover {
+  border-color: var(--muted);
+  color: var(--text);
+}
+
+.ctrl-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ctrl-btn .tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--tooltip-bg);
+  color: var(--tooltip-text);
+  font-size: .625rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.ctrl-btn:hover .tooltip {
+  opacity: 1;
+}
+
+.lang-label {
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  border: 1px solid var(--badge-border);
+  border-radius: 100px;
+  font-size: .6875rem;
+  font-weight: 400;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--badge-text);
+  background: var(--badge-bg);
+  transition: border-color .4s ease, color .4s ease, background .4s ease;
+}
+
+.badge-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--red);
+  animation: blink 3s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .15; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
